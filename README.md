@@ -1,6 +1,6 @@
 ## Hi there 👋
 # 💫 About Me:
-Web Development student<br>Interestead in web design, specially the visual part like colour, animation and UX design<br>Also interested in logics and coding<br>🌱Currently learning Java and JS besides my actual studies🌱
+Web Development student<br>Interested in web design, specially the visual part like colour, animation and UX design<br>Also interested in logics and coding<br>🌱Currently learning Java and JS besides my actual studies🌱
 
 
 # 💻 Tech Stack:
